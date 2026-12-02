@@ -102,8 +102,16 @@ void _showPhoneDialog() {
               keyboardType: TextInputType.phone,
               textDirection: TextDirection.ltr,
               inputFormatters: [LengthLimitingTextInputFormatter(11)],
+              style: TextStyle(
+                fontSize: 18,
+                letterSpacing: 1.0,
+                color: Theme.of(context).colorScheme.onSurface,
+              ),
               decoration: InputDecoration(
                 hintText: '09121234567',
+                hintStyle: TextStyle(
+                  color: Theme.of(context).colorScheme.onSurface.withOpacity(0.4),
+                ),
                 errorText: msg.isEmpty ? null : msg,
                 errorMaxLines: 3,
               ),
