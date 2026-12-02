@@ -146,7 +146,7 @@ class _DesktopHomePageState extends State<DesktopHomePage>
           _brandMark(size: 44),
           const SizedBox(width: 12),
           const Text(
-            'چالاک سافت',
+            'چالاک دسک',
             style: TextStyle(
               fontSize: 24,
               fontWeight: FontWeight.w800,
@@ -488,7 +488,7 @@ class _DesktopHomePageState extends State<DesktopHomePage>
           ),
           const SizedBox(height: 16),
           const Text(
-            'چالاک سافت، راهکاری امن و ساده برای دسترسی و پشتیبانی از راه دور دستگاه‌هاست.',
+            'چالاک دسک، راهکاری امن و ساده برای دسترسی و پشتیبانی از راه دور دستگاه‌هاست.',
             style: TextStyle(fontSize: 15, height: 1.8, color: _kBrandMuted),
           ),
           const SizedBox(height: 22),
